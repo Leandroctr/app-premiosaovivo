@@ -6,6 +6,9 @@ export const fallbackIcons = {
   icon512: "/icons/premios-ao-vivo-icon-512.png",
 };
 
+export const splashLogoUrl = "/pwa/premios-ao-vivo-splash-logo.png";
+export const appleTouchIcon = { url: "/apple-touch-icon.png", sizes: "180x180" };
+
 const publicStorage = "https://myivwdbnpbuooncehwds.supabase.co/storage/v1/object/public/app-assets";
 const previousIcons = {
   favicon: `${publicStorage}/favicon/1782871727671-4b66152b-ee5b-46df-ab69-eae9ed9e7616-favicon_premios_ao_vivo_32x32.png`,
